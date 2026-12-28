@@ -1,0 +1,66 @@
+Mon Dec 28 08:29:38 UTC 2026
+== check.py
+Lemma 1: agreement in 4000 random cases
+Theorem 1, digraph test: s = 1 good exactly for n >= 3 in the range tested
+Theorem 1, digraph test: s = 2 good exactly for n >= 7 in the range tested
+Theorem 1, digraph test: s = 3 good exactly for n >= 13 in the range tested
+Theorem 1, transport test: s = 4 least n 21
+Theorem 1, transport test: s = 5 least n 31
+Remark after Theorem 1: 255 cases
+k 1 n 1 words with first letter a without odd closed walks of length 3 : 0
+k 1 n 2 words with first letter a without odd closed walks of length 3 : 0
+k 1 n 3 words with first letter a without odd closed walks of length 3 : 1
+k 2 n 1 words with first letter a without odd closed walks of length 5 : 0
+k 2 n 2 words with first letter a without odd closed walks of length 5 : 0
+k 2 n 3 words with first letter a without odd closed walks of length 5 : 0
+k 2 n 4 words with first letter a without odd closed walks of length 5 : 0
+k 2 n 5 words with first letter a without odd closed walks of length 5 : 0
+k 2 n 6 words with first letter a without odd closed walks of length 5 : 2
+k 3 n 1 words with first letter a without odd closed walks of length 7 : 0
+k 3 n 2 words with first letter a without odd closed walks of length 7 : 0
+k 3 n 3 words with first letter a without odd closed walks of length 7 : 0
+k 3 n 4 words with first letter a without odd closed walks of length 7 : 0
+k 3 n 5 words with first letter a without odd closed walks of length 7 : 0
+k 3 n 6 words with first letter a without odd closed walks of length 7 : 0
+k 3 n 7 words with first letter a without odd closed walks of length 7 : 0
+k 3 n 8 words with first letter a without odd closed walks of length 7 : 0
+k 1 widths [3] words 1 : good (also without Lemma 1), and Lemma 2 holds in 0 cases
+k 2 widths [6] words 2 : good (also without Lemma 1), and Lemma 2 holds in 2 cases
+k 3 widths [10] words 1 : good (also without Lemma 1), and Lemma 2 holds in 2 cases
+k 4 widths [15] words 1 : good (also without Lemma 1), and Lemma 2 holds in 4 cases
+k 5 widths [21] words 1 : good (also without Lemma 1), and Lemma 2 holds in 8 cases
+k 6 widths [27] words 1 : good (also without Lemma 1), and Lemma 2 holds in 16 cases
+k 7 widths [35] words 1 : good, and Lemma 2 holds in 32 cases
+k 8 widths [44] words 1 : good, and Lemma 2 holds in 64 cases
+log of the search for k = 5, n = 20: 256 parts, 68923264410 words, 34315791804 of them skipped by symmetry, no word found
+ALL CHECKS PASSED
+== search.c: exhaustive search, no word may be found
+DONE k=1 n=2 prefix=a words=3 skipped=0 good=0
+DONE k=2 n=5 prefix=a words=126 skipped=0 good=0
+DONE k=3 n=9 prefix=a words=24310 skipped=0 good=0
+DONE k=4 n=14 prefix=aaa words=4457400 skipped=0 good=0
+DONE k=4 n=14 prefix=aab words=5200300 skipped=1144066 good=0
+DONE k=4 n=14 prefix=aba words=5200300 skipped=2496144 good=0
+DONE k=4 n=14 prefix=abb words=5200300 skipped=3848222 good=0
+== sat.py: at the width W(k) the formula has a model, and check.py accepts the word
+k=3 n=10: 10 classes of sign sequences, 1380 variables, 15311 clauses
+k 3 width 10 aabaaababaababbbabbb : good
+k=4 n=15: 30 classes of sign sequences, 7845 variables, 128971 clauses
+k 4 width 15 aabaaaababaabababbbabababbabbb : good
+== sat.py: at the width W(k)-1 there is no model; the proof is checked by drat-trim
+CaDiCaL 2.1.3
+k=3 n=9: 10 classes of sign sequences, 1221 variables, 12475 clauses
+s UNSATISFIABLE
+s VERIFIED
+k=4 n=14: 30 classes of sign sequences, 7276 variables, 112715 clauses
+s UNSATISFIABLE
+s VERIFIED
+k=5 n=20: 94 classes of sign sequences, 39880 variables, 865279 clauses
+s UNSATISFIABLE
+s VERIFIED
+k=6 n=26: 316 classes of sign sequences, 206708 variables, 5752817 clauses
+s UNSATISFIABLE
+s VERIFIED
+ALL COMPUTATIONS PASSED
+exit status 0
+Mon Dec 28 08:34:14 UTC 2026
